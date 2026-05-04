@@ -1,0 +1,21 @@
+# ninja log v6
+45	520	7992099723372080	CMakeFiles/madison_finalProject2026V2.dir/Characters/Enemy.cpp.obj	def2d062914b30d3
+11	485	7992099723031983	CMakeFiles/madison_finalProject2026V2.dir/Characters/Player.cpp.obj	51ee707b928a572a
+33	498	7992099723241969	CMakeFiles/madison_finalProject2026V2.dir/Weapons/ShortSword.cpp.obj	2f32211a6357eeec
+27	486	7992099723191992	CMakeFiles/madison_finalProject2026V2.dir/Weapons/Fists.cpp.obj	f1e587f1d64fb3fc
+39	1271	7992099723302091	CMakeFiles/madison_finalProject2026V2.dir/Button.cpp.obj	eb5a97a713705ce7
+16	756	7992099723071997	CMakeFiles/madison_finalProject2026V2.dir/Character.cpp.obj	347f9af1ba90b3e4
+21	860	7992099723131974	CMakeFiles/madison_finalProject2026V2.dir/Weapon.cpp.obj	be253385a2283b00
+4	1144	7992104490087194	CMakeFiles/madison_finalProject2026V2.dir/main.cpp.obj	91eef169a6dde7ab
+1144	2023	7992104501490255	madison_finalProject2026V2.exe	7d735dcd2e548e3d
+84	841	7996300871184143	build.ninja	a5e6e9c4362d35d1
+84	841	7996300871184143	F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release/cmake_install.cmake	a5e6e9c4362d35d1
+9	490	7996300871521079	CMakeFiles/madison_finalProject2026V2.dir/Characters/Player.cpp.obj	51ee707b928a572a
+40	498	7996300871840888	CMakeFiles/madison_finalProject2026V2.dir/Characters/Enemy.cpp.obj	def2d062914b30d3
+29	511	7996300871725508	CMakeFiles/madison_finalProject2026V2.dir/Weapons/ShortSword.cpp.obj	2f32211a6357eeec
+24	515	7996300871670432	CMakeFiles/madison_finalProject2026V2.dir/Weapons/Fists.cpp.obj	f1e587f1d64fb3fc
+14	718	7996300871580017	CMakeFiles/madison_finalProject2026V2.dir/Character.cpp.obj	347f9af1ba90b3e4
+19	811	7996300871630390	CMakeFiles/madison_finalProject2026V2.dir/Weapon.cpp.obj	be253385a2283b00
+35	1196	7996300871785664	CMakeFiles/madison_finalProject2026V2.dir/Button.cpp.obj	eb5a97a713705ce7
+5	1369	7996300871481069	CMakeFiles/madison_finalProject2026V2.dir/main.cpp.obj	91eef169a6dde7ab
+1369	2329	7996300885135211	madison_finalProject2026V2.exe	7d735dcd2e548e3d

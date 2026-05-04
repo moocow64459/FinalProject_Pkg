@@ -1,0 +1,50 @@
+[
+{
+  "directory": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IC:\\Users\\Madison_PC\\.vcpkg-clion\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\madison_finalProject2026V2.dir\\main.cpp.obj /FdCMakeFiles\\madison_finalProject2026V2.dir\\ /FS -c \"F:\\GitHub Repos\\madison-finalProject2026V2\\main.cpp\"",
+  "file": "F:/GitHub Repos/madison-finalProject2026V2/main.cpp",
+  "output": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release/CMakeFiles/madison_finalProject2026V2.dir/main.cpp.obj"
+},
+{
+  "directory": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IC:\\Users\\Madison_PC\\.vcpkg-clion\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\madison_finalProject2026V2.dir\\Characters\\Player.cpp.obj /FdCMakeFiles\\madison_finalProject2026V2.dir\\ /FS -c \"F:\\GitHub Repos\\madison-finalProject2026V2\\Characters\\Player.cpp\"",
+  "file": "F:/GitHub Repos/madison-finalProject2026V2/Characters/Player.cpp",
+  "output": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release/CMakeFiles/madison_finalProject2026V2.dir/Characters/Player.cpp.obj"
+},
+{
+  "directory": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IC:\\Users\\Madison_PC\\.vcpkg-clion\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\madison_finalProject2026V2.dir\\Character.cpp.obj /FdCMakeFiles\\madison_finalProject2026V2.dir\\ /FS -c \"F:\\GitHub Repos\\madison-finalProject2026V2\\Character.cpp\"",
+  "file": "F:/GitHub Repos/madison-finalProject2026V2/Character.cpp",
+  "output": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release/CMakeFiles/madison_finalProject2026V2.dir/Character.cpp.obj"
+},
+{
+  "directory": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IC:\\Users\\Madison_PC\\.vcpkg-clion\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\madison_finalProject2026V2.dir\\Weapon.cpp.obj /FdCMakeFiles\\madison_finalProject2026V2.dir\\ /FS -c \"F:\\GitHub Repos\\madison-finalProject2026V2\\Weapon.cpp\"",
+  "file": "F:/GitHub Repos/madison-finalProject2026V2/Weapon.cpp",
+  "output": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release/CMakeFiles/madison_finalProject2026V2.dir/Weapon.cpp.obj"
+},
+{
+  "directory": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IC:\\Users\\Madison_PC\\.vcpkg-clion\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\madison_finalProject2026V2.dir\\Weapons\\Fists.cpp.obj /FdCMakeFiles\\madison_finalProject2026V2.dir\\ /FS -c \"F:\\GitHub Repos\\madison-finalProject2026V2\\Weapons\\Fists.cpp\"",
+  "file": "F:/GitHub Repos/madison-finalProject2026V2/Weapons/Fists.cpp",
+  "output": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release/CMakeFiles/madison_finalProject2026V2.dir/Weapons/Fists.cpp.obj"
+},
+{
+  "directory": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IC:\\Users\\Madison_PC\\.vcpkg-clion\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\madison_finalProject2026V2.dir\\Weapons\\ShortSword.cpp.obj /FdCMakeFiles\\madison_finalProject2026V2.dir\\ /FS -c \"F:\\GitHub Repos\\madison-finalProject2026V2\\Weapons\\ShortSword.cpp\"",
+  "file": "F:/GitHub Repos/madison-finalProject2026V2/Weapons/ShortSword.cpp",
+  "output": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release/CMakeFiles/madison_finalProject2026V2.dir/Weapons/ShortSword.cpp.obj"
+},
+{
+  "directory": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IC:\\Users\\Madison_PC\\.vcpkg-clion\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\madison_finalProject2026V2.dir\\Button.cpp.obj /FdCMakeFiles\\madison_finalProject2026V2.dir\\ /FS -c \"F:\\GitHub Repos\\madison-finalProject2026V2\\Button.cpp\"",
+  "file": "F:/GitHub Repos/madison-finalProject2026V2/Button.cpp",
+  "output": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release/CMakeFiles/madison_finalProject2026V2.dir/Button.cpp.obj"
+},
+{
+  "directory": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release",
+  "command": "C:\\PROGRA~1\\MICROS~2\\2022\\COMMUN~1\\VC\\Tools\\MSVC\\1444~1.352\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IC:\\Users\\Madison_PC\\.vcpkg-clion\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /EHsc /O2 /Ob2 /DNDEBUG -std:c++17 -MD /FoCMakeFiles\\madison_finalProject2026V2.dir\\Characters\\Enemy.cpp.obj /FdCMakeFiles\\madison_finalProject2026V2.dir\\ /FS -c \"F:\\GitHub Repos\\madison-finalProject2026V2\\Characters\\Enemy.cpp\"",
+  "file": "F:/GitHub Repos/madison-finalProject2026V2/Characters/Enemy.cpp",
+  "output": "F:/GitHub Repos/madison-finalProject2026V2/cmake-build-release/CMakeFiles/madison_finalProject2026V2.dir/Characters/Enemy.cpp.obj"
+}
+]
